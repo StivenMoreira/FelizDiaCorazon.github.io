@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Día de la Mujer</title>
+
+<!-- Fuentes -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--color-texto:#ffffff;
+--color-secundario:#f7d7e3;
+--glass:rgba(255,255,255,0.08);
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+min-height:100vh;
+overflow-x:hidden;
+color:white;
+position:relative;
+background:#000;
+}
+
+/* Fondo */
+
+body::before{
+content:"";
+position:fixed;
+inset:0;
+
+background:
+linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.55)),
+url("foto2.jpg") center/cover no-repeat;
+
+filter:blur(2px);
+transform:scale(1.05);
+
+z-index:-2;
+}
+
+body::after{
+content:"";
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top,rgba(255,255,255,0.10),transparent 35%),
+linear-gradient(180deg,rgba(12,12,20,0.10),rgba(8,8,12,0.70));
+z-index:-1;
+}
+
+/* Contenedor */
+
+.contenedor{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px 18px;
+}
+
+/* Tarjeta */
+
+.tarjeta{
+width:100%;
+max-width:1200px;
+border-radius:30px;
+padding:40px 28px 34px;
+
+background:linear-gradient(135deg,rgba(255,255,255,0.10),rgba(255,255,255,0.04));
+backdrop-filter:blur(10px);
+
+box-shadow:0 20px 60px rgba(0,0,0,0.35);
+border:1px solid rgba(255,255,255,0.12);
+
+display:flex;
+flex-direction:column;
+gap:30px;
+}
+
+/* TITULO */
+
+.titulo{
+text-align:center;
+}
+
+.feliz{
+display:block;
+font-family:'Montserrat',sans-serif;
+font-weight:800;
+letter-spacing:4px;
+font-size:clamp(1.2rem,2vw,1.8rem);
+}
+
+.mujer{
+display:block;
+font-family:'Great Vibes',cursive;
+font-size:clamp(3rem,7vw,6rem);
+margin-top:-10px;
+color:white;
+text-shadow:0 6px 20px rgba(0,0,0,0.4);
+}
+
+/* Subtitulo */
+
+.subtitulo{
+font-size:clamp(1rem,2.2vw,1.45rem);
+line-height:1.5;
+color:#f9f1f4;
+text-align:center;
+margin-top:10px;
+}
+
+.firma{
+text-align:center;
+margin-top:10px;
+font-size:clamp(1.1rem,2vw,1.5rem);
+font-style:italic;
+color:var(--color-secundario);
+}
+
+/* Galería */
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:24px;
+max-width:980px;
+margin:0 auto;
+}
+
+/* Polaroid */
+
+.polaroid{
+background:white;
+border-radius:6px;
+padding:12px 12px 20px;
+
+box-shadow:
+0 18px 35px rgba(0,0,0,0.32),
+0 4px 10px rgba(0,0,0,0.10);
+
+transition:transform .3s;
+}
+
+.polaroid:hover{
+transform:translateY(-8px);
+}
+
+.polaroid img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:2px;
+}
+
+.caption{
+text-align:center;
+color:#444;
+font-size:.95rem;
+margin-top:12px;
+font-weight:600;
+}
+
+/* Rotación */
+
+.izquierda{
+transform:rotate(-8deg);
+margin-top:30px;
+}
+
+.centro{
+transform:scale(1.05);
+z-index:2;
+}
+
+.derecha{
+transform:rotate(8deg);
+margin-top:30px;
+}
+
+/* Frase final */
+
+.frase-final{
+text-align:center;
+max-width:900px;
+margin:0 auto;
+
+padding:14px 18px;
+border-radius:18px;
+
+background:var(--glass);
+
+font-size:clamp(.95rem,2vw,1.15rem);
+line-height:1.7;
+color:#fff8fb;
+}
+
+.frase-final strong{
+color:#ffd4e0;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.galeria{
+grid-template-columns:1fr;
+max-width:430px;
+}
+
+.izquierda,
+.centro,
+.derecha{
+transform:rotate(0);
+margin-top:0;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="contenedor">
+
+<section class="tarjeta">
+
+<div class="titulo">
+<span class="feliz">FELIZ DIA DE LA</span>
+<span class="mujer">Mujer</span>
+</div>
+
+<p class="subtitulo">
+Para aquella mujer admirable, valiosa y especial,
+que inspira con su esencia,
+su inteligencia y su manera única de ser.
+</p>
+
+<p class="firma">
+Te adoro corazón ❤
+</p>
+
+<div class="galeria">
+
+<article class="polaroid izquierda">
+<img src="foto2.jpg">
+<div class="caption">Momentos hermosos</div>
+</article>
+
+<article class="polaroid centro">
+<img src="foto3.jpg">
+<div class="caption">Tu esencia e inteligencia brilla siempre mi Arquitecta</div>
+</article>
+
+<article class="polaroid derecha">
+<img src="foto1.jpg">
+<div class="caption">Abrazos que se sienten</div>
+</article>
+
+</div>
+
+<div class="frase-final">
+
+Todos los que te admiramos hoy celebramos tu fuerza,
+tu ternura, tu capacidad de soñar,
+de construir, de sostener y de iluminar la vida
+de quienes te rodean con tus ocurrencias.
+
+<strong>Eres una mujer maravillosa.</strong>
+
+</div>
+
+</section>
+
+</main>
+
+</body>
+</html>
